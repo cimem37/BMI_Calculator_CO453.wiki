@@ -43,15 +43,15 @@ BMI classifications of score :
 | 03 | Overweight | height = 171, weight = 85 | BMI = 29 | 29.07 | Successful Calculation |
 | 04 | Obese Class I | height = 171 , weight = 95 | BMI = 32 | 32.49 | Successful Calculation |
 | 05 | Obese Class II | height = 171 , weight = 105 | BMI = 35 | 35.91 | Successful Calculation |
-| 06 | Underweight max | height = 171 , weight = 125 | BMI = 42 | 42.75 | Successful Calculation |
+| 06 | Obese Class III | height = 171 , weight = 125 | BMI = 42 | 42.75 | Successful Calculation |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement : I could have made an GUI .
+2. Improvement : I could have made the application accessible on the Internet .
+3. Extension : I could have added more measuring systems than the Metric alone .
+4. Limitation : I should fix any spelling / syntax errors if there is any .
+5. Improvement : I should make an sharing result option for the result with a certificate produced by the app automatically .
