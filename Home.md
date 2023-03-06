@@ -38,7 +38,7 @@ BMI classifications of score :
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 01 | Underweight min | height = 171 weight = 40 | BMI = 14 | 13.68 | Successful Calculation  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 | 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
