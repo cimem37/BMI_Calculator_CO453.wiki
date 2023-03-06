@@ -20,11 +20,6 @@ BMI classifications of score :
 | Obese Class III | >= 40.0 |
 
 
-
-![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
-
-
-
 ## Design
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
