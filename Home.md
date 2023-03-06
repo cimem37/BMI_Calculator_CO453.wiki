@@ -1,6 +1,6 @@
 # App02: Body Mass Index Calculator
 ## Description
-I have developed an program that will give the user his BMI ( Body Mass Index ) according to his inputs ( them being height and weight )  risk of a variety of medical conditions including type 2 diabetes, heart disease and cancer.
+I have developed an program that will give the user his BMI ( Body Mass Index ) according to his inputs ( them being height and weight )  Bad BMI can be an indicator of bad health which could lead to the risk of a variety of medical conditions including type 2 diabetes, heart disease and cancer.
 
 For most adults, BMI gives a good estimate of your weight-related health risks. If your BMI is over 35, your weight is definitely putting your health at risk, regardless of the factors below. However, there are some situations where BMI may underestimate or overestimate these risks in the 25-35 BMI range. The main ones are:
 1. Children
@@ -8,12 +8,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
 
-## Basic Features (aprox. 45%)
-1. Output a heading and a introduction explaining the application
-2. Prompts the use to enter their weight and height.
-3. Calculates and displays their BMI value.
-    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-6. Outputs the WHO (World Health Organisation) weight status as illustrated below
+BMI classifications of score :
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
@@ -24,23 +19,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
 
-## Advanced Features (75%)
-4. Allows users a choice of imperial units or metric units        
-**Imperial Units:** weight in stones and pounds, height in feet and inches    
-**Metric Units:** weight in Kilograms, height in metres
-5. Calculates and displays their BMI value in imperial or metric.
-    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-    * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-7. Add code to your project so that the use can choose between App01 and App02
-8. Displays a message explaining to BAME groups their extra risks.
-9. Outputs error message when an invalid number is entered
-10. Outputs an error message when an invalid choice is entered
+
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
-## Outstanding Features (85%)
-11. A Mobile Phone App version of the calculator or
-12. Adding adjustments for BAME, and Children
+
 
 ## Design
 ### UML Activity Diagram
