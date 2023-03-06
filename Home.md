@@ -40,10 +40,10 @@ BMI classifications of score :
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 171 weight = 40 | BMI = 14 | 13.68 | Successful Calculation  |
 | 02 | Normal | height = 171 , weight = 65 | BMI = 22 | 22.23 | Successful Calculation |
-| 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  | Successful Calculation |
-| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  | Successful Calculation |
-| 05 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  | Successful Calculation |
-| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  | Successful Calculation |
+| 03 | Overweight | height = 171, weight = 85 | BMI = 29 | 29.07 | Successful Calculation |
+| 04 | Obese Class I | height = 171 , weight = 95 | BMI = 32 | 32.49 | Successful Calculation |
+| 05 | Obese Class II | height = 171 , weight = 105 | BMI = 35 | 35.91 | Successful Calculation |
+| 06 | Underweight max | height = 171 , weight = 125 | BMI = 42 | 42.75 | Successful Calculation |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
