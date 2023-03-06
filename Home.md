@@ -34,23 +34,7 @@ BMI classifications of score :
 ![image](https://user-images.githubusercontent.com/76502749/223244504-49b7a8fd-c364-4ebd-8793-77eda5bea1d8.png)
 
 ![image](https://user-images.githubusercontent.com/76502749/223244768-f6a0b6c0-a469-4031-983a-092c75c08b95.png)
-  
-
-*Please replace this example console screen shot*    
-
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
-### BMI Chart Used
-
-![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-
+ 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
