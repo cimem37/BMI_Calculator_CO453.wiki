@@ -28,14 +28,13 @@ BMI classifications of score :
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Fyll functioning application accepts all inputs / makes calculations
+1. Full functioning application accepts all inputs / makes calculations
 ![image](https://user-images.githubusercontent.com/76502749/223243932-82dc6a87-59b7-409e-bef4-d56c0993bfae.png)
 2. Rejects incompatible anwsers / gives error messages
 ![image](https://user-images.githubusercontent.com/76502749/223244504-49b7a8fd-c364-4ebd-8793-77eda5bea1d8.png)
 
 ![image](https://user-images.githubusercontent.com/76502749/223244768-f6a0b6c0-a469-4031-983a-092c75c08b95.png)
-3. Outputting results
-4. Displaying a message to BAME groups    
+  
 
 *Please replace this example console screen shot*    
 
